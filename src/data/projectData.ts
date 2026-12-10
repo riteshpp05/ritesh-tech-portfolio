@@ -165,7 +165,7 @@ async function resolveEntityConfig(entityName) {
     platform: 'Web Platform & Private LLM',
     stackSummary: 'React · TypeScript · Python · FastAPI · Llama.cpp · RAG',
     heroImage: '/images/ceo_chatbot.png',
-    github: undefined,
+    github: 'https://github.com/riteshpp05/Tower-CEO',
     liveDemo: undefined,
     overview: [
       'An executive intelligence platform providing instant, natural-language financial analysis and forecasting through private local LLM inference.',
@@ -409,7 +409,7 @@ def inspect_frame(frame):
     platform: 'Web Application & Local AI',
     stackSummary: 'Ollama · Llama 2 · Nomic Embeddings · FAISS · LangGraph · SQLite',
     heroImage: '/images/rag_chatbot.png',
-    github: undefined,
+    github: 'https://github.com/riteshpp05/Multimodal-RAG',
     liveDemo: undefined,
     overview: [
       'A private multimodal document intelligence system that synthesizes insights across unstructured text, tables, and embedded diagrams.',
@@ -540,7 +540,7 @@ app = workflow.compile()`,
     platform: 'Cloud AI Platform',
     stackSummary: 'GPT-4 · LangChain · Sentence Transformers · Pinecone · AWS · Docker',
     heroImage: '/images/medical_chatbot.png',
-    github: undefined,
+    github: 'https://github.com/riteshpp05/Medical-chatbot',
     liveDemo: undefined,
     overview: [
       'A clinical question-answering assistant designed to help healthcare practitioners rapidly query medical reference literature.',

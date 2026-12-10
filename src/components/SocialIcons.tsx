@@ -70,7 +70,7 @@ const SocialIcons = () => {
         </span>
         <span data-cursor="icons">
           <a
-            href="https://www.linkedin.com/in/riteshpatil-32946b26b"
+            href="https://www.linkedin.com/in/ritesh-patil-32946b26b/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Connect with Ritesh Patil on LinkedIn"

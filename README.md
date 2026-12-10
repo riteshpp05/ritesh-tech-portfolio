@@ -78,7 +78,7 @@ npm run preview
 This Vite project is ready to be deployed out of the box to Vercel, Netlify, or GitHub Pages. Just link your repository to the platform and set the build command to `npm run build` and publish directory to `dist`.
 
 ## 📬 Contact
-- **LinkedIn:** [Ritesh Patil](https://www.linkedin.com/in/riteshpatil-32946b26b)
+- **LinkedIn:** [Ritesh Patil](https://www.linkedin.com/in/ritesh-patil-32946b26b/)
 
 ---
 *MIT License - Copyright (c) 2026 Ritesh Patil*

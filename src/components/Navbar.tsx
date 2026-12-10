@@ -57,7 +57,7 @@ const Navbar = ({ onOpenProject }: NavbarProps) => {
           <img src="/logo.png" alt="Ritesh Patil Logo" style={{ height: '40px', width: 'auto', objectFit: 'contain' }} />
         </a>
         <a
-          href="https://www.linkedin.com/in/riteshpatil-32946b26b"
+          href="https://www.linkedin.com/in/ritesh-patil-32946b26b/"
           className="navbar-connect"
           data-cursor="disable"
           target="_blank"
