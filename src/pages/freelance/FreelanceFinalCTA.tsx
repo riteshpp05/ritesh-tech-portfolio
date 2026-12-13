@@ -12,12 +12,12 @@ const FreelanceFinalCTA = () => {
     >
       <div className="fl-container">
         <div className="fl-final-box fl-reveal" ref={(el) => (refs.current[0] = el)}>
-          <div className="fl-final-badge">READY TO EXECUTE</div>
+          <div className="fl-final-badge">LET’S GET STARTED</div>
           <h2 className="fl-final-heading">
-            HAVE AN AI WORKFLOW, CUSTOM PLATFORM, OR AUTOMATION BOTTLENECK?
+            GOT A WORKFLOW HEADACHE, AN SAP BTP TOOL, OR A PRIVATE AI IDEA IN MIND?
           </h2>
           <p className="fl-final-sub">
-            Let's turn your concept into reliable, test-driven, production-ready software.
+            Send over a quick note—we’ll figure out the simplest reliable way to build it.
           </p>
           <div className="fl-final-ctas">
             <a
@@ -28,13 +28,13 @@ const FreelanceFinalCTA = () => {
                 scrollToLenis("#inquiry", { offset: -24, duration: 1.2 });
               }}
             >
-              START A PROJECT ↗
+              TELL ME ABOUT IT ↗
             </a>
             <a
               href="mailto:riteshpatil702811@gmail.com"
               className="fl-btn-secondary"
             >
-              EMAIL DIRECTLY ↗
+              SEND AN EMAIL ↗
             </a>
           </div>
         </div>

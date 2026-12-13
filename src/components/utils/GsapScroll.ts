@@ -52,7 +52,7 @@ export function setCharTimeline(
         )
         .to(".landing-container", { opacity: 0, duration: 0.4 }, 0)
         .to(".landing-container", { y: "40%", duration: 0.8 }, 0)
-        .fromTo(".about-me", { y: "-50%" }, { y: "0%" }, 0);
+        .fromTo(".about-me", { y: "48px" }, { y: "0px" }, 0);
 
       tl2
         .to(

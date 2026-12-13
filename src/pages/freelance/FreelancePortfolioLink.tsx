@@ -13,18 +13,18 @@ const FreelancePortfolioLink = () => {
     >
       <div className="fl-container">
         <div className="fl-portfolio-box fl-reveal" ref={(el) => (refs.current[0] = el)}>
-          <div className="fl-portfolio-tag-pill">INTERACTIVE 3D EXPERIENCE</div>
-          <h2 className="fl-portfolio-heading">CURIOUS ABOUT MY BROADER ENGINEERING PROFILE?</h2>
+          <div className="fl-portfolio-tag-pill">MAIN PORTFOLIO</div>
+          <h2 className="fl-portfolio-heading">WANT TO SEE MY FULL BACKGROUND &amp; WORK HISTORY?</h2>
           <p className="fl-portfolio-sub">
-            Explore my interactive 3D workstation, complete career trajectory, technical skill index,
-            and software journey across robotics, computer vision, and enterprise platforms.
+            Visit the main site to check out my experience at Cloudstine and earlier teams,
+            full technical stack, and the interactive 3D showcase.
           </p>
           <button
             className="fl-btn-primary"
             onClick={() => navigate("/")}
-            aria-label="View the full 3D Ritesh Patil portfolio"
+            aria-label="Open Ritesh Patil main portfolio"
           >
-            VIEW FULL 3D PORTFOLIO →
+            BACK TO MAIN PORTFOLIO →
           </button>
         </div>
       </div>

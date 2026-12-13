@@ -20,22 +20,25 @@ Ritesh Patil is an SAP BTP Associate and AI/ML Engineer from Pune, India, curren
 ### 1. SAP Joule Integration with SAP Ariba SLP — Genting Malaysia Berhad
 Enterprise integration of SAP Joule with SAP Ariba Supplier Lifecycle and Performance (SLP) on SAP BTP. Configured SAP BTP services, IAS/IPS, OIDC trust, SAP Build Work Zone, Ariba app registrations, Sourcing CDM API access, BTP destinations, and Joule formations. Resolved authentication, client-ID mismatch, and content synchronization issues, verifying HTTP 200 destination connectivity, Work Zone provider status, and Joule formation readiness.
 
-### 2. Master Data Repository & Governance Platform — Enterprise Data Management & SAP BTP
+### 2. SAP BTP Observability Lens (BTP Lens) — Cloud Spend & App Health Monitor
+Multi-account SAP BTP monitoring and FinOps dashboard built with SAP CAP (Node.js), OData V4, and SAPUI5. Connects SAP BTP Usage and Accounting Service (UAS) REST APIs with Cloud Foundry Platform API v3 to translate cryptic app GUIDs into real names, monitor live container CPU/RAM vs quota, trigger anomaly alerts, export CSV reports, and estimate proportional per-app container cost across accounts.
+
+### 3. Master Data Repository & Governance Platform — Enterprise Data Management & SAP BTP
 Enterprise master-data governance platform engineered on SAP BTP for centralized data management, validation, approval, and downstream S/4HANA syndication. Built with SAP CAP, Node.js, CDS, SAP HANA Cloud, XSUAA, and SAP Build Process Automation. Features a metadata-driven architecture handling dynamic validation and multi-algorithm duplicate detection (Levenshtein, Sørensen–Dice, Soundex).
 
-### 3. CEO-Tower — Generative AI & Financial Intelligence
+### 4. CEO-Tower — Generative AI & Financial Intelligence
 Enterprise Generative AI and Financial Intelligence Platform. Designed for executive-level decision support integrating financial data from Zoho Books APIs. Built with React, TypeScript, Python, FastAPI, Llama.cpp, and RAG. Features local LLM inference for data privacy, conversational memory via Supabase, and real-time token streaming.
 
-### 4. Industrial Object Detection & Quality Inspection — Computer Vision & Edge Deployment
+### 5. Industrial Object Detection & Quality Inspection — Computer Vision & Edge Deployment
 Real-time computer vision system for automated industrial defect detection and offline inspection. Trained models using YOLO on AWS SageMaker, converted to TensorFlow Lite, and deployed to Android edge devices for real-time inference without internet connectivity.
 
-### 5. Multimodal RAG Chatbot — Document Intelligence & Conversational AI
+### 6. Multimodal RAG Chatbot — Document Intelligence & Conversational AI
 A document and image-aware retrieval-augmented generation system with conversational memory. Built with Ollama, Llama 2 7B, Nomic Embeddings, FAISS, and LangGraph. Processes both text PDFs and image-based documents using OCR, maintaining multi-turn context with SQLite.
 
-### 6. Medical Knowledge RAG Chatbot — Healthcare AI
+### 7. Medical Knowledge RAG Chatbot — Healthcare AI
 A retrieval-augmented medical question-answering system grounded in a large medical knowledge base. Built with GPT-4, LangChain, Sentence Transformers, and Pinecone. Deployed using Docker containers on AWS EC2. Provides source citations to eliminate medical hallucination.
 
-### 7. Virtual Kiosk — EdTech Offline Learning Platform
+### 8. Virtual Kiosk — EdTech Offline Learning Platform
 Offline-first educational platform serving rural and low-connectivity areas. Built with AngularJS, Node.js, and Express.js and packaged as a standalone `.exe` executable. Features JSON-based smart routing and YouTube fallback integration.
 
 ## Career History

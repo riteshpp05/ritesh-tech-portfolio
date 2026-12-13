@@ -1,13 +1,13 @@
 import { useReveal } from "../../hooks/useReveal";
 
 const WHY_ITEMS = [
-  { index: "01", icon: "◈", title: "Engineering-First Mindset", description: "Solutions architected for reliability, scalability, and long-term maintainability — never fragile hackathon scripts." },
-  { index: "02", icon: "⬡", title: "Problem Before Technology", description: "I dissect the business objective first, then select the right lightweight tools — not force-fitting unnecessary trends." },
-  { index: "03", icon: "▲", title: "Production-Oriented Code", description: "Defensive error handling, clean schemas, deterministic logging, and security best practices baked in from day zero." },
-  { index: "04", icon: "◫", title: "End-to-End Execution", description: "Single-point ownership covering data pipelines, backend architecture, UI implementation, and containerized deployment." },
-  { index: "05", icon: "⌥", title: "Pragmatic AI Architecture", description: "Local LLMs (Llama.cpp), hybrid vector search, LangChain, and SAP AI Core deployed where they solve real enterprise problems." },
-  { index: "06", icon: "⌘", title: "Zero Agency Overhead", description: "You deal directly with the engineer designing and writing the code. Rapid iteration, zero telephone games, no inflated markups." },
-  { index: "07", icon: "◷", title: "Transparent Communication", description: "Async-first updates, clear milestone demos, and actionable technical documentation so you always own your codebase." },
+  { index: "01", icon: "◈", title: "Built to Hold Up", description: "Careful error checks and clean structure so things keep working months later—not fragile quick scripts." },
+  { index: "02", icon: "⬡", title: "Problem First, Tools Second", description: "If a simple database rule works better than an AI model, I’ll tell you upfront and save you money." },
+  { index: "03", icon: "▲", title: "Honest Safety Boundaries", description: "Strict privacy limits, login checks, and refusal rules so tools don’t leak data or guess answers." },
+  { index: "04", icon: "◫", title: "One Person Owns It", description: "From database tables and backend APIs to the frontend screens and cloud deployment—nothing gets lost between teams." },
+  { index: "05", icon: "⌥", title: "Private AI Experience", description: "Real hands-on work with local Llama/Ollama setups, citation-backed search, and SAP BTP integrations." },
+  { index: "06", icon: "⌘", title: "No Agency Markup", description: "You talk straight to the person writing the code, with quick feedback cycles and clear weekly progress." },
+  { index: "07", icon: "◷", title: "Plain-English Docs", description: "You walk away with code and guides your own staff can understand, maintain, and extend comfortably." },
 ];
 
 const FreelanceWhyMe = () => {
@@ -16,10 +16,10 @@ const FreelanceWhyMe = () => {
   return (
     <>
       <div className="fl-reveal" ref={(el) => (refs.current[9] = el)}>
-        <span className="fl-section-label">Why Work With Me</span>
-        <h2 className="fl-section-heading">ENGINEERING THAT SOLVES THE REAL BOTTLENECK.</h2>
+        <span className="fl-section-label">Working Style</span>
+        <h2 className="fl-section-heading">PRACTICAL HELP WITHOUT THE FLUFF.</h2>
         <p className="fl-section-sub">
-          Not a marketing agency selling pre-packaged templates. An autonomous engineer who understands business logic and writes clean, production-grade software.
+          I’m not an agency selling pre-made pitch decks. I take time to learn your workflow and write software that cleanly removes the bottleneck.
         </p>
       </div>
 

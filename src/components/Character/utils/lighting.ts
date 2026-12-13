@@ -55,8 +55,8 @@ const setLighting = (scene: THREE.Scene) => {
       ease: ease,
     });
     gsap.to(".character-rim", {
-      y: "55%",
-      opacity: 1,
+      y: "-15%",
+      opacity: 0.78,
       delay: 0.2,
       duration: 2,
     });

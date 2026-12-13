@@ -9,11 +9,11 @@ const FreelanceCaseStudies = () => {
   return (
     <>
       <div className="fl-cases-header fl-reveal" ref={(el) => (refs.current[10] = el)}>
-        <span className="fl-section-label">Selected Case Studies</span>
-        <h2 className="fl-section-heading">Built for real problems. Tested in production.</h2>
+        <span className="fl-section-label">Real Project Walkthroughs</span>
+        <h2 className="fl-section-heading">Built for real teams. Explained in plain English.</h2>
         <p className="fl-section-sub">
-          Architectural deep dives demonstrating end-to-end engineering rigor — from problem formulation,
-          custom pipelines, and local LLM privacy to production deployments.
+          Open any project below to see how its pieces fit together using an Entity-Relationship (ER) map,
+          what problem it solved, and how data flows from start to finish.
         </p>
       </div>
 
@@ -54,12 +54,12 @@ const FreelanceCaseStudies = () => {
                   {/* Problem & Solution Callout Blocks */}
                   <div className="fl-case-problem-solution-grid">
                     <div className="fl-case-callout fl-callout-problem">
-                      <div className="fl-callout-badge problem">THE PROBLEM</div>
+                      <div className="fl-callout-badge problem">WHAT WAS BROKEN</div>
                       <p className="fl-callout-text">{problemText}</p>
                     </div>
 
                     <div className="fl-case-callout fl-callout-solution">
-                      <div className="fl-callout-badge solution">ENGINEERED SOLUTION</div>
+                      <div className="fl-callout-badge solution">HOW WE FIXED IT</div>
                       <p className="fl-callout-text">{solutionText}</p>
                     </div>
                   </div>
@@ -67,7 +67,7 @@ const FreelanceCaseStudies = () => {
                   {/* Key Capabilities / Goals */}
                   {goals.length > 0 && (
                     <div className="fl-case-goals-row">
-                      <span className="fl-case-goals-label">KEY DELIVERABLES:</span>
+                      <span className="fl-case-goals-label">WHAT IT DELIVERS:</span>
                       <div className="fl-case-goals-tags">
                         {goals.map((goal, gIdx) => (
                           <span key={gIdx} className="fl-case-goal-pill">
@@ -89,7 +89,7 @@ const FreelanceCaseStudies = () => {
                 <div className="fl-case-action-col">
                   {project.outcome && project.outcome.length > 0 && (
                     <div className="fl-case-outcomes-box">
-                      <div className="fl-case-outcome-title">MEASURABLE IMPACT</div>
+                      <div className="fl-case-outcome-title">REAL RESULTS</div>
                       <ul className="fl-case-outcome-list">
                         {project.outcome.slice(0, 3).map((item, oIdx) => (
                           <li key={oIdx} className="fl-case-outcome-item">
@@ -104,9 +104,9 @@ const FreelanceCaseStudies = () => {
                   <button
                     className="fl-btn-primary fl-case-view-btn"
                     onClick={() => navigate(`/projects/${project.slug}`)}
-                    aria-label={`View complete case study for ${project.title}`}
+                    aria-label={`Read plain-English case study and ER diagram for ${project.title}`}
                   >
-                    <span>VIEW CASE STUDY</span>
+                    <span>READ ER &amp; BREAKDOWN</span>
                     <span className="fl-btn-arrow" aria-hidden="true">→</span>
                   </button>
                 </div>

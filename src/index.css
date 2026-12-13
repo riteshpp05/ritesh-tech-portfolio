@@ -146,6 +146,8 @@ body {
   margin: auto;
   margin-top: 50px;
   margin-bottom: -100px;
+  z-index: 1;
+  background-color: var(--backgroundColor);
 }
 
 .techstack h2 {
@@ -190,7 +192,7 @@ section,
   width: 100%;
   height: 100dvh;
   pointer-events: none;
-  z-index: -1;
+  z-index: 0;
 }
 
 @media screen and (max-width: 768px) {
@@ -222,7 +224,7 @@ section,
   .canvas-wrapper {
     position: absolute;
     height: 100dvh;
-    z-index: -1;
+    z-index: 0;
   }
   .tech-canvas {
     width: 100% !important;

@@ -3,28 +3,28 @@ import { scrollToLenis } from "../../components/utils/lenisStore";
 
 const MODELS = [
   {
-    title: "Project-Based Build",
-    badge: "FIXED SCOPE",
-    description: "For clearly defined web platforms, AI pipelines, and enterprise automation with explicit milestones and fixed deliverables.",
-    note: "✓ Milestone delivery · Defined timeline · Fixed deliverables",
+    title: "Fixed Project Build",
+    badge: "CLEAR MILESTONES",
+    description: "Best when you know what tool or automation you need—we lock down the scope, timeline, and deliverables upfront.",
+    note: "✓ Clear milestone check-ins · Fixed scope · Predictable timeline",
   },
   {
-    title: "MVP Development",
-    badge: "FAST TURNAROUND",
-    description: "For founders and early-stage teams aiming to bring a validated, working AI or web product to market within 2–4 weeks.",
-    note: "✓ Core features first · Rapid iteration · Full IP handoff",
+    title: "Fast MVP Launch",
+    badge: "2–4 WEEKS",
+    description: "Best for founders wanting a working version of their AI assistant, internal portal, or web app live in users’ hands fast.",
+    note: "✓ Core features first · Weekly live demos · Full code ownership",
   },
   {
-    title: "AI & Systems Consulting",
-    badge: "ARCHITECTURE AUDIT",
-    description: "Expert advisory for vector search topologies, local LLM feasibility, and cloud or SAP BTP system design before building.",
-    note: "✓ Stack evaluation · Feasibility analysis · Architecture blueprint",
+    title: "Architecture & Feasibility Check",
+    badge: "SECOND OPINION",
+    description: "Before investing months in building, let’s review your data, privacy limits, SAP BTP setup, or local AI hardware needs.",
+    note: "✓ Clear diagram & plan · Cost realism check · Honest feedback",
   },
   {
-    title: "Dedicated Engineering",
-    badge: "RETAINER",
-    description: "For established businesses needing continuous feature development, pipeline optimizations, maintenance, and technical ownership.",
-    note: "✓ Guaranteed hours · Priority response · Ongoing roadmap execution",
+    title: "Ongoing Engineering Help",
+    badge: "MONTHLY SUPPORT",
+    description: "Continuous improvements, new integrations, and reliable maintenance for teams already running tools in production.",
+    note: "✓ Dedicated weekly hours · Fast bug fixes · Steady progress",
   },
 ];
 
@@ -34,10 +34,10 @@ const FreelanceEngagement = () => {
   return (
     <>
       <div className="fl-reveal" ref={(el) => (refs.current[6] = el)}>
-        <span className="fl-section-label">Engagement Models</span>
-        <h2 className="fl-section-heading">HOW WE CAN WORK TOGETHER.</h2>
+        <span className="fl-section-label">Ways to Work Together</span>
+        <h2 className="fl-section-heading">PICK THE SETUP THAT FITS YOUR TEAM.</h2>
         <p className="fl-section-sub">
-          Flexible structures tailored to your technical timeline and project complexity. Every engagement starts with a straightforward scoping discussion.
+          Every project starts with a quick, no-pressure chat to see if we’re a good fit and agree on scope.
         </p>
       </div>
 
@@ -66,10 +66,10 @@ const FreelanceEngagement = () => {
 
       <div className="fl-engagement-pricing fl-reveal" ref={(el) => (refs.current[7] = el)}>
         <div className="fl-pricing-text-block">
-          <span className="fl-pricing-tag">TRANSPARENT PRICING</span>
+          <span className="fl-pricing-tag">SIMPLE PRICING</span>
           <p className="fl-engagement-pricing-text">
-            Engagements are priced based on technical scope, complexity, and timeline requirements.
-            You receive clear deliverables, direct communication, and zero hidden markups.
+            Pricing depends on how big the build is and how quickly you need it—no hidden add-ons,
+            no surprises midway through the project.
           </p>
         </div>
         <a
@@ -81,7 +81,7 @@ const FreelanceEngagement = () => {
           }}
           style={{ flexShrink: 0 }}
         >
-          DISCUSS YOUR PROJECT ↗
+          TALK THROUGH YOUR IDEA ↗
         </a>
       </div>
     </>

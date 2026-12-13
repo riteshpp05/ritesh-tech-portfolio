@@ -22,18 +22,18 @@ const SectionHeading = ({ number, title }: { number: string; title: string }) =>
 );
 
 const sections = [
-  { id: 'overview', label: 'Overview' },
-  { id: 'problem', label: 'Problem' },
-  { id: 'goals', label: 'Goals' },
-  { id: 'role', label: 'My Role' },
-  { id: 'architecture', label: 'Architecture' },
-  { id: 'deep-dive', label: 'Technical Deep Dive' },
-  { id: 'decisions', label: 'Engineering Decisions' },
-  { id: 'challenges', label: 'Challenges' },
-  { id: 'flow', label: 'End-to-End Flow' },
-  { id: 'tech-stack', label: 'Technology Stack' },
-  { id: 'outcome', label: 'Outcome' },
-  { id: 'learnings', label: 'Learnings' },
+  { id: 'overview', label: 'What It Does' },
+  { id: 'problem', label: 'The Problem' },
+  { id: 'goals', label: 'Main Goals' },
+  { id: 'role', label: 'What I Built' },
+  { id: 'architecture', label: 'ER & Architecture' },
+  { id: 'deep-dive', label: 'How It Works' },
+  { id: 'decisions', label: 'Key Choices' },
+  { id: 'challenges', label: 'Problems & Fixes' },
+  { id: 'flow', label: 'Step-by-Step Flow' },
+  { id: 'tech-stack', label: 'Tools Used' },
+  { id: 'outcome', label: 'Results' },
+  { id: 'learnings', label: 'Takeaways' },
 ];
 
 const ProjectCaseStudy = () => {
@@ -154,7 +154,7 @@ const ProjectCaseStudy = () => {
             </Link>
           </div>
           <div className="case-study-topbar-meta">
-            <span className="case-study-badge">CANONICAL CASE STUDY</span>
+            <span className="case-study-badge">PROJECT BREAKDOWN</span>
             <span className="case-study-id-badge">{project.slug.toUpperCase()}</span>
           </div>
         </div>
@@ -185,7 +185,13 @@ const ProjectCaseStudy = () => {
               id="overview"
               ref={setSectionRef('overview')}
             >
-              <SectionHeading number="01" title="Overview" />
+              <SectionHeading number="01" title="What This Project Does" />
+              {project.plainEnglishOverview && (
+                <div className="cs-simple-callout">
+                  <span className="cs-simple-badge">IN SIMPLE WORDS</span>
+                  <p>{project.plainEnglishOverview}</p>
+                </div>
+              )}
               {project.overview.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
@@ -197,7 +203,7 @@ const ProjectCaseStudy = () => {
               id="problem"
               ref={setSectionRef('problem')}
             >
-              <SectionHeading number="02" title="The Problem" />
+              <SectionHeading number="02" title="Why We Built It" />
               {project.problem.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
@@ -209,7 +215,7 @@ const ProjectCaseStudy = () => {
               id="goals"
               ref={setSectionRef('goals')}
             >
-              <SectionHeading number="03" title="Goals" />
+              <SectionHeading number="03" title="Main Goals" />
               <ul className="case-study-goals">
                 {project.goals.map((g, i) => (
                   <li key={i}>{g}</li>
@@ -223,7 +229,7 @@ const ProjectCaseStudy = () => {
               id="role"
               ref={setSectionRef('role')}
             >
-              <SectionHeading number="04" title="My Role" />
+              <SectionHeading number="04" title="What I Built" />
               {project.myRole.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
@@ -235,11 +241,14 @@ const ProjectCaseStudy = () => {
               id="architecture"
               ref={setSectionRef('architecture')}
             >
-              <SectionHeading number="05" title="Architecture" />
+              <SectionHeading number="05" title="ER Diagram & System Flow" />
               {project.architectureDescription && (
                 <p>{project.architectureDescription}</p>
               )}
-              <ArchitectureSection flows={project.architectureFlows} />
+              <ArchitectureSection
+                flows={project.architectureFlows}
+                erArchitecture={project.erArchitecture}
+              />
             </section>
 
             {/* Technical Deep Dive */}
@@ -248,7 +257,7 @@ const ProjectCaseStudy = () => {
               id="deep-dive"
               ref={setSectionRef('deep-dive')}
             >
-              <SectionHeading number="06" title="Technical Deep Dive" />
+              <SectionHeading number="06" title="How It Works Inside" />
               <TechnicalDeepDive sections={project.technicalSections} />
             </section>
 
@@ -258,7 +267,7 @@ const ProjectCaseStudy = () => {
               id="decisions"
               ref={setSectionRef('decisions')}
             >
-              <SectionHeading number="07" title="Key Engineering Decisions" />
+              <SectionHeading number="07" title="Key Choices & Why" />
               <EngineeringDecisions decisions={project.engineeringDecisions} />
             </section>
 
@@ -268,7 +277,7 @@ const ProjectCaseStudy = () => {
               id="challenges"
               ref={setSectionRef('challenges')}
             >
-              <SectionHeading number="08" title="Challenges & Solutions" />
+              <SectionHeading number="08" title="Problems & How We Fixed Them" />
               <ChallengesSection challenges={project.challenges} />
             </section>
 
@@ -278,7 +287,7 @@ const ProjectCaseStudy = () => {
               id="flow"
               ref={setSectionRef('flow')}
             >
-              <SectionHeading number="09" title="End-to-End Flow" />
+              <SectionHeading number="09" title="Step-by-Step User Flow" />
               <FlowDiagram steps={project.endToEndFlow} />
             </section>
 
@@ -288,7 +297,7 @@ const ProjectCaseStudy = () => {
               id="tech-stack"
               ref={setSectionRef('tech-stack')}
             >
-              <SectionHeading number="10" title="Technology Stack" />
+              <SectionHeading number="10" title="Tools & Technologies" />
               <TechStackSection categories={project.techStack} />
             </section>
 
@@ -298,7 +307,7 @@ const ProjectCaseStudy = () => {
               id="outcome"
               ref={setSectionRef('outcome')}
             >
-              <SectionHeading number="11" title="Outcome" />
+              <SectionHeading number="11" title="Results" />
               <ul className="case-study-goals">
                 {project.outcome.map((o, i) => (
                   <li key={i}>{o}</li>
@@ -322,14 +331,14 @@ const ProjectCaseStudy = () => {
 
             {/* CTA */}
             <div className="case-study-cta case-study-fade-in">
-              <p>WANT AN AI SYSTEM OR FULL-STACK ARCHITECTURE BUILT FOR YOUR PRODUCT?</p>
+              <p>NEED SOMETHING LIKE THIS FOR YOUR TEAM OR PRODUCT?</p>
               <div className="case-study-cta-links">
                 <Link to="/freelance#inquiry" className="case-study-action-btn primary">
-                  START A PROJECT WITH RITESH ↗
+                  TALK ABOUT A PROJECT ↗
                 </Link>
                 {project.github && (
                   <a href={project.github} target="_blank" rel="noopener noreferrer" className="case-study-action-btn">
-                    GITHUB SOURCE ↗
+                    VIEW CODE ON GITHUB ↗
                   </a>
                 )}
                 <a
@@ -341,7 +350,7 @@ const ProjectCaseStudy = () => {
                   LINKEDIN ↗
                 </a>
                 <Link to="/freelance#case-studies" className="case-study-action-btn">
-                  ← BACK TO CASE STUDIES
+                  ← ALL CASE STUDIES
                 </Link>
               </div>
             </div>

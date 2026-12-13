@@ -13,47 +13,47 @@ const SERVICES: Service[] = [
   {
     index: "01",
     icon: "⬡",
-    title: "AI & Generative AI",
-    badge: "GENAI & RAG",
+    title: "Private AI & Document Search",
+    badge: "Q&A + LOCAL AI",
     description:
-      "Production-grade AI systems with private local LLMs, hybrid RAG retrieval, citation verification, and autonomous agent workflows with zero data leakage.",
-    examples: ["Custom RAG Pipelines", "Private LLMs (Llama.cpp)", "Document Intelligence", "Autonomous Agents", "Citation Grounding"],
+      "AI assistants that search your own manuals, reports, or accounts and point back to exact pages—with local hosting options so private company data never goes online.",
+    examples: ["Company Doc Q&A", "Private Local AI (Llama)", "PDF & Table Search", "Source Citations", "Safe Refusal Rules"],
   },
   {
     index: "02",
     icon: "⟳",
-    title: "Business Automation",
-    badge: "WORKFLOW ENGINE",
+    title: "Cutting Manual Busywork",
+    badge: "AUTOMATION",
     description:
-      "Automate manual business operations, multi-stage approval chains, asynchronous webhook pipelines, and real-time enterprise data synchronization.",
-    examples: ["Workflow Automation", "API Orchestration", "Approval Pipelines", "Event Webhooks", "Process Optimization"],
+      "Replace messy spreadsheets and copy-paste routines with automated checks, multi-step manager approvals, and scheduled syncs between the tools your team already uses.",
+    examples: ["Excel Bulk Checks", "Approval Flows", "Scheduled Syncs", "Webhook Triggers", "Duplicate Cleanup"],
   },
   {
     index: "03",
     icon: "◫",
-    title: "Custom Web Applications",
-    badge: "FULL-STACK PLATFORM",
+    title: "Web Apps & Team Portals",
+    badge: "FULL-STACK WEB",
     description:
-      "High-performance React, TypeScript, and FastAPI applications architected for reliability, responsive UI performance, and secure cloud deployment.",
-    examples: ["Executive Dashboards", "Internal Tools", "SaaS MVPs", "Custom Client Portals", "FastAPI Backends"],
+      "Fast, plain-spoken dashboards and internal portals built with React, TypeScript, and Python/Node—designed so non-technical staff can use them on day one.",
+    examples: ["Founder Dashboards", "Internal Ops Portals", "Early Product MVPs", "Client Portals", "FastAPI / Node Backends"],
   },
   {
     index: "04",
     icon: "◈",
-    title: "Data & Analytics",
-    badge: "ANALYTICS & BI",
+    title: "Spend & Operations Clarity",
+    badge: "REPORTING & FINOPS",
     description:
-      "Transform fragmented operational data into clean relational schemas, automated analytical pipelines, and real-time executive reporting dashboards.",
-    examples: ["Relational Modeling", "Real-Time Telemetry", "Automated Reporting", "Predictive Analytics", "Data Hygiene"],
+      "Pull scattered billing, cloud usage, and accounting numbers into one honest view—turning cryptic logs or raw IDs into plain tables, alerts, and CSV exports.",
+    examples: ["App Cost Breakdown", "Usage Charts", "CSV Exports", "Anomaly Alerts", "Clean Data Tables"],
   },
   {
     index: "05",
     icon: "⌥",
-    title: "System Integration",
-    badge: "ENTERPRISE CONNECT",
+    title: "SAP BTP & Third-Party Links",
+    badge: "SYSTEMS BRIDGE",
     description:
-      "Bridge proprietary databases, SAP BTP & Joule/Ariba services, payment gateways, and third-party SaaS APIs into cohesive, resilient software ecosystems.",
-    examples: ["SAP BTP & S/4HANA", "SAP Joule & Ariba", "Zoho Books APIs", "OData & REST", "IAS / OIDC Trust"],
+      "Connect SAP BTP, SAP Joule, Ariba, Zoho Books, or custom APIs smoothly—including single sign-on setup, destination debugging, and permission checks.",
+    examples: ["SAP BTP & CAP", "SAP Joule & Ariba", "Zoho Books APIs", "Cloud Foundry APIs", "IAS / OIDC Login"],
   },
 ];
 
@@ -63,11 +63,11 @@ const FreelanceServices = () => {
   return (
     <>
       <div className="fl-reveal" ref={(el) => (refs.current[6] = el)}>
-        <span className="fl-section-label">Engineering Capabilities</span>
-        <h2 className="fl-section-heading">WHAT I BUILD FOR YOUR BUSINESS.</h2>
+        <span className="fl-section-label">How I Can Help</span>
+        <h2 className="fl-section-heading">WHAT WE CAN BUILD TOGETHER.</h2>
         <p className="fl-section-sub">
-          Full-stack capabilities with specialized AI and systems engineering.
-          Zero speculative bloat — only clean, scalable software architected around your core business requirements.
+          Practical software built around how your team actually works—no extra buzzwords,
+          no bloated features you didn’t ask for.
         </p>
       </div>
 

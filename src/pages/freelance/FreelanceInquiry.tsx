@@ -125,11 +125,11 @@ const FreelanceInquiry = () => {
             className="fl-inquiry-left fl-reveal"
             ref={headerRef}
           >
-            <span className="fl-section-label">Start a Project</span>
-            <h2>Let's build something useful.</h2>
+            <span className="fl-section-label">Say Hello</span>
+            <h2>Let’s talk about what you’re building.</h2>
             <p>
-              Tell me what you're trying to build, automate, or improve. I'll
-              review your inquiry and respond within 24 hours.
+              Tell me in plain words what you’re hoping to build or fix—even if it’s
+              just a rough idea. I read every note myself and usually reply within a day.
             </p>
 
             <div className="fl-inquiry-contact-links">
@@ -318,7 +318,7 @@ const FreelanceInquiry = () => {
                     id="inquiry-description"
                     name="description"
                     className={`fl-form-textarea${errors.description ? " fl-error" : ""}`}
-                    placeholder="Describe your business problem, what you want to build or automate, and any relevant context…"
+                    placeholder="What problem are you trying to solve, who uses it, and roughly when do you want it live?"
                     value={form.description}
                     onChange={handleChange}
                     onBlur={handleBlur}
@@ -399,7 +399,7 @@ const FreelanceInquiry = () => {
                   {isSubmitting ? (
                     <span aria-live="polite">Preparing WhatsApp message…</span>
                   ) : (
-                    "Send via WhatsApp ↗"
+                    "Message Me on WhatsApp ↗"
                   )}
                 </button>
               </form>

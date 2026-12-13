@@ -32,7 +32,7 @@ const ProjectHero = ({ project }: Props) => {
 
       <div className="case-study-actions">
         <a href="#architecture" className="case-study-action-btn primary">
-          View Architecture
+          See System &amp; ER Diagram
         </a>
         {project.github && (
           <a
@@ -41,7 +41,7 @@ const ProjectHero = ({ project }: Props) => {
             rel="noopener noreferrer"
             className="case-study-action-btn"
           >
-            View Source Code
+            Open Code on GitHub
           </a>
         )}
         {project.liveDemo && (
@@ -51,7 +51,7 @@ const ProjectHero = ({ project }: Props) => {
             rel="noopener noreferrer"
             className="case-study-action-btn"
           >
-            Live Demo
+            Try Live Demo
           </a>
         )}
       </div>

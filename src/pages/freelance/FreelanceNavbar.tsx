@@ -110,7 +110,7 @@ const FreelanceNavbar = () => {
               scrollToLenis("#inquiry", { offset: -24, duration: 1.2 });
             }}
           >
-            START A PROJECT ↗
+            GET IN TOUCH ↗
           </a>
 
           {/* Mobile Hamburger Toggle */}

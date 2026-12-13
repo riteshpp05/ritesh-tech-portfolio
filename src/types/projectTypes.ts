@@ -2,14 +2,14 @@
 
 export interface CodeExample {
   language: string;
-  label: string; // e.g., "Representative implementation"
+  label: string;
   code: string;
   explanation: string;
 }
 
 export interface TechnicalSection {
   title: string;
-  content: string[];  // array of paragraphs
+  content: string[];
   codeExample?: CodeExample;
 }
 
@@ -23,8 +23,29 @@ export interface ArchitectureFlow {
   nodes: ArchitectureNode[];
 }
 
+export interface EREntity {
+  id: string;
+  name: string;
+  kind: 'User' | 'Frontend' | 'Service' | 'Database' | 'External' | 'AI Model';
+  summary: string;
+  occupiedBy: string[];
+}
+
+export interface ERRelation {
+  from: string;
+  to: string;
+  cardinality: string;
+  action: string;
+}
+
+export interface ERArchitecture {
+  plainEnglishSummary: string;
+  entities: EREntity[];
+  relations: ERRelation[];
+}
+
 export interface EngineeringDecision {
-  question: string;   // e.g., "Why metadata-driven architecture?"
+  question: string;
   answer: string;
 }
 
@@ -39,7 +60,7 @@ export interface FlowStep {
 }
 
 export interface TechCategory {
-  category: string;  // e.g., "Backend", "AI / ML", "Cloud"
+  category: string;
   items: string[];
 }
 
@@ -58,16 +79,18 @@ export interface Project {
   role: string;
   domain: string;
   platform: string;
-  stackSummary: string;   // short inline display, e.g., "SAP CAP · Node.js · CDS"
+  stackSummary: string;
   heroImage?: string;
   github?: string;
   liveDemo?: string;
 
-  overview: string[];           // paragraphs
-  problem: string[];            // paragraphs
-  goals: string[];              // bullet points
-  myRole: string[];             // paragraphs (first-person)
+  plainEnglishOverview?: string;
+  overview: string[];
+  problem: string[];
+  goals: string[];
+  myRole: string[];
 
+  erArchitecture?: ERArchitecture;
   architectureFlows: ArchitectureFlow[];
   architectureDescription?: string;
   architectureTree?: ArchitectureTreeNode;
@@ -80,6 +103,6 @@ export interface Project {
 
   techStack: TechCategory[];
 
-  outcome: string[];            // bullet points
-  learnings: string[];          // paragraphs
+  outcome: string[];
+  learnings: string[];
 }
