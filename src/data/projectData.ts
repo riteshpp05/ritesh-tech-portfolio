@@ -1,9 +1,133 @@
 import { Project } from '../types/projectTypes';
 
 export const projects: Project[] = [
-  // ─── 01. Master Data Repository & Governance Platform ───
+  // ─── 01. SAP Joule Integration with SAP Ariba SLP (Genting Malaysia Berhad) ───
   {
     id: 1,
+    slug: 'sap-joule-ariba-slp',
+    title: 'SAP Joule Integration with SAP Ariba SLP',
+    subtitle: 'Enterprise conversational AI integration connecting SAP Joule with SAP Ariba Supplier Lifecycle and Performance for Genting Malaysia Berhad on SAP BTP.',
+    role: 'SAP BTP Associate',
+    domain: 'Enterprise AI & Procurement · Genting Malaysia Berhad',
+    platform: 'SAP BTP · SAP Joule · SAP Ariba SLP',
+    stackSummary: 'SAP BTP · SAP Joule · SAP Ariba SLP · IAS / IPS · OIDC · SAP Build Work Zone',
+    heroImage: '/images/sap_joule_ariba.jpg',
+    github: undefined,
+    liveDemo: undefined,
+    overview: [
+      'Integrated SAP Joule into SAP Ariba and SAP Ariba Supplier Lifecycle and Performance (SLP) for Genting Malaysia Berhad on SAP Business Technology Platform (SAP BTP).',
+      'Enabled AI-powered natural language interactions within the procurement platform to streamline sourcing, purchasing, and supplier management workflows while enforcing enterprise identity federation and API security.'
+    ],
+    problem: [
+      'Enterprise procurement and supplier lifecycle teams navigating SAP Ariba SLP needed conversational AI assistance through SAP Joule, but enabling Joule across BTP and Ariba requires strict multi-service trust and configuration alignment.',
+      'Any mismatch across IAS/IPS identity provisioning, OIDC trust certificates, Ariba application client IDs, Sourcing CDM API permissions, BTP destinations, or SAP Build Work Zone content sync prevents Joule formations from initializing or communicating securely with Ariba workflows.'
+    ],
+    goals: [
+      'Integrate SAP Joule with SAP Ariba and SAP Ariba SLP to support natural-language procurement interactions',
+      'Streamline sourcing, purchasing, and supplier lifecycle workflows within Genting Malaysia Berhad’s landscape',
+      'Establish end-to-end identity trust across SAP Cloud Identity Services (IAS/IPS) and OIDC',
+      'Register Ariba applications and provision Sourcing CDM API access alongside BTP destinations',
+      'Validate Work Zone provider status, destination connectivity (HTTP 200), and Joule formation readiness'
+    ],
+    myRole: [
+      'Led technical configuration of SAP BTP services, IAS/IPS, OIDC trust, and SAP Build Work Zone',
+      'Registered SAP Ariba applications and configured Sourcing CDM API access and BTP destinations',
+      'Configured SAP Joule formations bridging SAP Build Work Zone and SAP Ariba SLP',
+      'Troubleshot cross-system authentication failures, client-ID mismatches, and content synchronization issues',
+      'Verified destination connectivity (HTTP 200), Work Zone provider status, and overall Joule formation readiness'
+    ],
+    architectureFlows: [
+      {
+        title: 'Identity Federation & Trust Layer',
+        nodes: [
+          { label: 'Procurement User' },
+          { label: 'SAP Build Work Zone' },
+          { label: 'IAS / IPS (OIDC Trust)' },
+          { label: 'SAP BTP Subaccount' },
+          { label: 'SAP Joule Formation' }
+        ]
+      },
+      {
+        title: 'Ariba SLP API & Connectivity Pipeline',
+        nodes: [
+          { label: 'SAP Joule Natural Language UI' },
+          { label: 'BTP Destinations (HTTP 200)' },
+          { label: 'Ariba App Registration' },
+          { label: 'Sourcing CDM API' },
+          { label: 'SAP Ariba SLP Workflows' }
+        ]
+      }
+    ],
+    technicalSections: [
+      {
+        title: 'IAS / IPS Federation, OIDC Trust & SAP Build Work Zone',
+        content: [
+          'SAP Joule relies on consistent user identity propagation between the launchpad layer and downstream Ariba realms. Configured SAP Identity Authentication Service (IAS) and Identity Provisioning Service (IPS) alongside OIDC trust in SAP BTP so procurement users authenticate seamlessly across SAP Build Work Zone and SAP Joule without token mismatches.',
+          'Provisioned and verified the SAP Build Work Zone site and content provider status so Ariba and Joule capabilities synchronize into a unified enterprise entry point.'
+        ]
+      },
+      {
+        title: 'Ariba App Registration, Sourcing CDM API & BTP Destinations',
+        content: [
+          'Registered dedicated Ariba API applications and configured Sourcing Common Data Model (CDM) API access to expose sourcing and supplier lifecycle data safely to SAP BTP.',
+          'Created and validated SAP BTP destinations linking the subaccount and Joule runtime to SAP Ariba SLP endpoints, verifying clean HTTP 200 connectivity checks before promoting the integration.'
+        ]
+      },
+      {
+        title: 'Joule Formation Orchestration & Cross-System Diagnostics',
+        content: [
+          'Configured SAP Joule formations across the BTP landscape and resolved real-world integration blockers including OAuth/OIDC authentication errors, client-ID mismatches between Ariba registrations and BTP destinations, and Work Zone content synchronization lags.',
+          'Executed final landscape validation across three readiness gates: BTP destination connectivity (HTTP 200), Work Zone content provider health, and Joule formation readiness.'
+        ]
+      }
+    ],
+    engineeringDecisions: [
+      {
+        question: 'Why enforce OIDC trust via IAS/IPS rather than isolated local BTP authentication?',
+        answer: 'SAP Joule and SAP Ariba SLP operate across distinct cloud trust boundaries. Centralizing federation in IAS/IPS with OIDC ensures consistent user attributes, avoids token replay or audience mismatches, and enables single sign-on inside SAP Build Work Zone.'
+      },
+      {
+        question: 'Why validate BTP destinations, Work Zone provider status, and Joule formations as separate readiness gates?',
+        answer: 'Cross-cloud SAP integrations frequently fail silently when content sync lags behind API registration. Isolating destination HTTP 200 health, Work Zone provider sync, and formation activation pinpoints authentication vs. metadata sync faults rapidly.'
+      }
+    ],
+    challenges: [
+      {
+        challenge: 'Authentication failures and client-ID mismatches between registered Ariba applications, IAS OIDC trust, and BTP destinations.',
+        solution: 'Audited Ariba app registration client credentials against BTP destination configurations and OIDC trust metadata, aligning token endpoints and client IDs until BTP destination checks returned HTTP 200.'
+      },
+      {
+        challenge: 'Content synchronization delays preventing SAP Build Work Zone and Joule formations from reflecting Ariba SLP capabilities.',
+        solution: 'Diagnosed Work Zone provider status and re-triggered content synchronization alongside formation provisioning, verifying healthy provider status and full Joule formation readiness.'
+      }
+    ],
+    endToEndFlow: [
+      { label: 'User Authentication', description: 'Procurement user signs in through IAS/IPS OIDC trust inside SAP Build Work Zone' },
+      { label: 'Joule Prompt', description: 'User enters a natural-language query for sourcing, purchasing, or supplier management' },
+      { label: 'Formation Routing', description: 'SAP Joule formation resolves intent and invokes configured Ariba SLP capability' },
+      { label: 'BTP Destination Call', description: 'Authenticated request routes through verified BTP destination (HTTP 200) using registered Ariba client' },
+      { label: 'Ariba SLP Execution', description: 'Sourcing CDM API and Ariba SLP respond with live supplier/procurement context inside Joule' }
+    ],
+    techStack: [
+      { category: 'SAP AI & Launchpad', items: ['SAP Joule', 'SAP Build Work Zone', 'SAP BTP'] },
+      { category: 'Procurement & APIs', items: ['SAP Ariba', 'SAP Ariba SLP', 'Sourcing CDM API', 'Ariba APIs', 'BTP Destinations'] },
+      { category: 'Identity & Trust', items: ['SAP IAS', 'SAP IPS', 'OIDC Trust', 'Joule Formations'] }
+    ],
+    outcome: [
+      'Integrated SAP Joule with SAP Ariba and SAP Ariba SLP on SAP BTP for Genting Malaysia Berhad',
+      'Enabled AI-powered natural language interactions across sourcing, purchasing, and supplier management workflows',
+      'Verified BTP destination connectivity (HTTP 200), Work Zone provider status, and Joule formation readiness',
+      'Resolved cross-service authentication, client-ID mismatch, and content synchronization blockers end to end'
+    ],
+    learnings: [
+      'Cross-cloud SAP Joule integrations depend equally on identity architecture (IAS/IPS, OIDC) and API destination hygiene — debugging both systematically saves days of trial and error.',
+      'Verifying destination HTTP 200 responses, Work Zone provider sync, and formation status independently provides a reliable readiness checklist for enterprise BTP deployments.'
+    ]
+  },
+
+  // ─── 02. Master Data Repository & Governance Platform ───
+  {
+    id: 2,
     slug: 'mdr',
     title: 'Master Data Repository & Governance Platform',
     subtitle: 'Centralized master data governance, validation engine, and S/4HANA syndication on SAP BTP.',
@@ -154,9 +278,9 @@ async function resolveEntityConfig(entityName) {
     ]
   },
 
-  // ─── 02. CEO-Tower ───
+  // ─── 03. CEO-Tower ───
   {
-    id: 2,
+    id: 3,
     slug: 'ceo-tower',
     title: 'CEO-Tower',
     subtitle: 'Private Generative AI and Financial Intelligence Platform for executive decision support.',
@@ -278,9 +402,9 @@ def stream_financial_analysis(context: str, query: str):
     ]
   },
 
-  // ─── 03. Industrial Object Detection & Quality Inspection ───
+  // ─── 04. Industrial Object Detection & Quality Inspection ───
   {
-    id: 3,
+    id: 4,
     slug: 'industrial-object-detection',
     title: 'Industrial Object Detection & Inspection',
     subtitle: 'Real-time computer vision system for automated defect detection on edge hardware.',
@@ -398,9 +522,9 @@ def inspect_frame(frame):
     ]
   },
 
-  // ─── 04. Multimodal RAG Chatbot ───
+  // ─── 05. Multimodal RAG Chatbot ───
   {
-    id: 4,
+    id: 5,
     slug: 'multimodal-rag',
     title: 'Multimodal RAG Chatbot',
     subtitle: 'Document- and image-aware retrieval-augmented generation with stateful conversational memory.',
@@ -529,9 +653,9 @@ app = workflow.compile()`,
     ]
   },
 
-  // ─── 05. Medical Knowledge RAG Chatbot ───
+  // ─── 06. Medical Knowledge RAG Chatbot ───
   {
-    id: 5,
+    id: 6,
     slug: 'medical-chatbot',
     title: 'Medical Knowledge RAG Chatbot',
     subtitle: 'Clinical reference question-answering system grounded in verified medical literature.',
@@ -650,9 +774,9 @@ def generate_clinical_answer(query: str, context_chunks: list):
     ]
   },
 
-  // ─── 06. Virtual Kiosk — Offline Learning Platform ───
+  // ─── 07. Virtual Kiosk — Offline Learning Platform ───
   {
-    id: 6,
+    id: 7,
     slug: 'virtual-kiosk',
     title: 'Virtual Kiosk — Offline EdTech',
     subtitle: 'Offline-first digital learning platform for low-connectivity rural education environments.',

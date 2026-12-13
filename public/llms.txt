@@ -1,62 +1,63 @@
-# Ritesh Patil — AI/ML Engineer & Generative AI Developer
+# Ritesh Patil — SAP BTP Associate & AI/ML Engineer
 
-> Official portfolio of Ritesh Patil, an AI/ML Engineer and Generative AI Developer based in Pune, Maharashtra, India.
+> Official portfolio of Ritesh Patil, an SAP BTP Associate and AI/ML Engineer based in Pune, Maharashtra, India.
 
 ## Who is Ritesh Patil?
 
-Ritesh Patil is an AI/ML Engineer and Generative AI Developer from Pune, India, currently working as an AI Engineer at Abhiyanta India Solutions. He has 3+ years of hands-on experience building production-ready AI systems — including RAG pipelines, Agentic AI workflows, Computer Vision solutions, and Cloud-Native AI deployments. He bridges the gap between AI research and real-world enterprise applications.
+Ritesh Patil is an SAP BTP Associate and AI/ML Engineer from Pune, India, currently working at Cloudstine. He specializes in integrating SAP Joule with SAP Ariba SLP on SAP BTP as well as engineering SAP CAP (Node.js) applications, RAG pipelines, Agentic AI workflows, Computer Vision solutions, and AWS/Docker production deployments.
 
 ## Core Expertise
 
+- **SAP & Enterprise**: SAP BTP, SAP Joule, SAP Ariba SLP, SAP Build Work Zone, SAP CAP (Node.js), CDS, SAP HANA Cloud, SAP Build Process Automation, SAP AI Core, IAS/IPS, OIDC, XSUAA, AppRouter, OData V4
 - **Generative AI & RAG Systems**: LangChain, LangGraph, Ollama, OpenAI GPT-4, FAISS, Pinecone, Prompt Engineering, RAG pipeline architecture
-- **Agentic AI**: Multi-agent orchestration, tool-calling agents, autonomous AI workflows, Microsoft Copilot Studio, Power Automate
-- **Computer Vision & ML**: YOLO (v8/v11), TensorFlow, OpenCV, Roboflow, TensorFlow Lite, medical imaging
-- **Cloud & MLOps**: AWS EC2, AWS SageMaker, Docker, Kubernetes, CI/CD, SAP AI Core, SAP BTP
-- **Enterprise AI Integration**: Microsoft Copilot Studio, Power Automate, Dataverse, M365 (Teams, Outlook, SharePoint)
-- **Languages & Frameworks**: Python, FastAPI, Angular, Node.js, Express.js
+- **Agentic AI**: Multi-agent orchestration, tool-calling agents, autonomous AI workflows
+- **Computer Vision & ML**: YOLO (v8/v11), TensorFlow, OpenCV, TensorFlow Lite
+- **Cloud & MLOps**: AWS (EC2, S3, Lambda, SageMaker, IAM, VPC), Docker, Docker Compose, GitHub Actions, CI/CD
+- **Languages & Frameworks**: Python, SQL, JavaScript, Node.js, React, FastAPI, AngularJS
 
 ## Notable Projects
 
-### 1. Master Data Repository & Governance Platform — Enterprise Data Management & SAP BTP
-Enterprise master-data governance platform engineered on SAP BTP for centralized data management, validation, approval, and downstream S/4HANA syndication. Built with SAP CAP, Node.js, CDS, SAP HANA Cloud, XSUAA, and SAP Build Process Automation. Features a metadata-driven architecture handling dynamic validation and multi-algorithm duplicate detection (Levenshtein, Dice, Soundex).
+### 1. SAP Joule Integration with SAP Ariba SLP — Genting Malaysia Berhad
+Enterprise integration of SAP Joule with SAP Ariba Supplier Lifecycle and Performance (SLP) on SAP BTP. Configured SAP BTP services, IAS/IPS, OIDC trust, SAP Build Work Zone, Ariba app registrations, Sourcing CDM API access, BTP destinations, and Joule formations. Resolved authentication, client-ID mismatch, and content synchronization issues, verifying HTTP 200 destination connectivity, Work Zone provider status, and Joule formation readiness.
 
-### 2. CEO-Tower — Generative AI & Financial Intelligence
+### 2. Master Data Repository & Governance Platform — Enterprise Data Management & SAP BTP
+Enterprise master-data governance platform engineered on SAP BTP for centralized data management, validation, approval, and downstream S/4HANA syndication. Built with SAP CAP, Node.js, CDS, SAP HANA Cloud, XSUAA, and SAP Build Process Automation. Features a metadata-driven architecture handling dynamic validation and multi-algorithm duplicate detection (Levenshtein, Sørensen–Dice, Soundex).
+
+### 3. CEO-Tower — Generative AI & Financial Intelligence
 Enterprise Generative AI and Financial Intelligence Platform. Designed for executive-level decision support integrating financial data from Zoho Books APIs. Built with React, TypeScript, Python, FastAPI, Llama.cpp, and RAG. Features local LLM inference for data privacy, conversational memory via Supabase, and real-time token streaming.
 
-### 3. Industrial Object Detection & Quality Inspection — Computer Vision & Edge Deployment
+### 4. Industrial Object Detection & Quality Inspection — Computer Vision & Edge Deployment
 Real-time computer vision system for automated industrial defect detection and offline inspection. Trained models using YOLO on AWS SageMaker, converted to TensorFlow Lite, and deployed to Android edge devices for real-time inference without internet connectivity.
 
-### 4. Multimodal RAG Chatbot — Document Intelligence & Conversational AI
+### 5. Multimodal RAG Chatbot — Document Intelligence & Conversational AI
 A document and image-aware retrieval-augmented generation system with conversational memory. Built with Ollama, Llama 2 7B, Nomic Embeddings, FAISS, and LangGraph. Processes both text PDFs and image-based documents using OCR, maintaining multi-turn context with SQLite.
 
-### 5. Medical Knowledge RAG Chatbot — Healthcare AI
+### 6. Medical Knowledge RAG Chatbot — Healthcare AI
 A retrieval-augmented medical question-answering system grounded in a large medical knowledge base. Built with GPT-4, LangChain, Sentence Transformers, and Pinecone. Deployed using Docker containers on AWS EC2. Provides source citations to eliminate medical hallucination.
 
-### 6. Virtual Kiosk — EdTech Offline Learning Platform
-Offline-first educational platform serving rural and low-connectivity areas. Built with Angular, Node.js, and Express.js and packaged as a standalone executable via pkg. Features JSON-based routing for configurable learning paths without internet dependency.
+### 7. Virtual Kiosk — EdTech Offline Learning Platform
+Offline-first educational platform serving rural and low-connectivity areas. Built with AngularJS, Node.js, and Express.js and packaged as a standalone `.exe` executable. Features JSON-based smart routing and YouTube fallback integration.
 
 ## Career History
 
-- **AI Engineer** — Abhiyanta India Solutions (Present, Pune, India)
-  Building enterprise AI solutions: SAP AI Core, SAP BTP, Microsoft Copilot Studio, RAG architectures, LLM integrations, M365 automation.
+- **SAP BTP Associate** — Cloudstine (October 2026 – Present)
+  Integrating SAP Joule with SAP Ariba SLP (Genting Malaysia Berhad) on SAP BTP, configuring IAS/IPS, OIDC trust, SAP Build Work Zone, Ariba app registrations, Sourcing CDM APIs, BTP destinations, and Joule formations.
 
-- **Machine Learning Engineer** — Automation Teknix (2025–2026, Pune, India)
+- **AI Engineer Intern** — Abhiyanta India Solutions (June 2026 – October 2026, Pune, India)
+  Architected Master Data Repository (MDR) on SAP BTP (SAP CAP, Node.js, CDS, SAP HANA Cloud, BPA, XSUAA) and engineered CEO-Tower (FastAPI, Llama.cpp, RAG, Supabase, Zoho Books APIs).
+
+- **Machine Learning Engineer** — Automation Teknix (November 2025 – March 2026, Pune, India)
   Built industrial object detection pipeline (YOLO → TFLite → AWS SageMaker → Android). Delivered end-to-end MLOps from training to edge deployment.
 
-- **Software Engineer Intern** — Jnana Prabodhini (2025, Pune, India)
-  Developed offline/online Virtual Kiosk platform with AngularJS, responsive UIs, and JSON-based routing for educational content delivery.
+- **Software Engineer Intern** — Jnana Prabodhini (January 2025 – June 2025, Pune, India)
+  Developed offline/online Virtual Kiosk platform with AngularJS, responsive UIs, and JSON-based smart routing.
 
-## Education
+## Education & Certifications
 
-- **PG Diploma in Artificial Intelligence & Machine Learning** — MIT World Peace University, Pune (2024–2025)
-- **B.Sc Computer Science** — Abasaheb Garware College, Pune (2020–2023)
-
-## Availability
-
-Ritesh Patil is based in Pune, India and is open to:
-- Full-time AI/ML Engineer or Generative AI Developer roles (remote or Pune-based)
-- Enterprise AI consulting and freelance AI development projects
-- RAG system design, Agentic AI development, and Computer Vision engineering
+- **PG Diploma in Artificial Intelligence & Machine Learning** — MIT World Peace University, Pune (July 2024 – May 2025)
+- **B.Sc Computer Science** — Abasaheb Garware College, Pune (August 2020 – June 2023)
+- **SAP Certified – Joule Studio Developer** (SAP Joule, SAP BTP, SAP AI Core)
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** (LLM, RAG)
 
 ## Contact & Links
 

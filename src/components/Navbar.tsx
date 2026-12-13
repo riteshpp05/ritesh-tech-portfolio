@@ -1,13 +1,9 @@
 import { useLocation, useNavigate } from "react-router-dom";
 import HoverLinks from "./HoverLinks";
-import { scrollToLenis } from "./utils/lenisProvider";
+import { scrollToLenis } from "./utils/lenisStore";
 import "./styles/Navbar.css";
 
-interface NavbarProps {
-  onOpenProject?: (slug: string) => void;
-}
-
-const Navbar = ({ onOpenProject }: NavbarProps) => {
+const Navbar = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const isProjectPage = location.pathname.startsWith('/projects/');
@@ -25,12 +21,8 @@ const Navbar = ({ onOpenProject }: NavbarProps) => {
 
   const handleCaseStudiesClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    if (isProjectPage) {
-      navigate('/projects/mdr');
-    } else if (isFreelancePage) {
-      navigate('/projects/mdr');
-    } else if (onOpenProject) {
-      onOpenProject('mdr');
+    if (isProjectPage || isFreelancePage) {
+      navigate('/projects/sap-joule-ariba-slp');
     } else {
       scrollToLenis('#work', { offset: -20, duration: 1.3 });
     }
@@ -73,8 +65,8 @@ const Navbar = ({ onOpenProject }: NavbarProps) => {
           </li>
           <li>
             <a
-              data-href="#case-studies"
-              href="#case-studies"
+              data-href="#work"
+              href="#work"
               onClick={handleCaseStudiesClick}
               aria-label="View Project Case Studies & System Design"
             >

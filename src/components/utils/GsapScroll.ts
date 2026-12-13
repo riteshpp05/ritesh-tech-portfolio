@@ -20,7 +20,7 @@ export function setCharTimeline(
   const tl2 = gsap.timeline({
     scrollTrigger: {
       trigger: ".about-section",
-      start: "center 55%",
+      start: "bottom 70%",
       end: "bottom top",
       scrub: true,
       invalidateOnRefresh: true,
@@ -57,11 +57,11 @@ export function setCharTimeline(
       tl2
         .to(
           camera.position,
-          { z: 30, y: 13, duration: 6, delay: 2, ease: "power3.inOut" },
+          { z: 30, y: 13, duration: 6, delay: 1, ease: "power3.inOut" },
           0
         )
-        .to(".about-section", { y: "30%", duration: 6 }, 0)
-        .to(".about-section", { opacity: 0, delay: 3, duration: 2 }, 0)
+        .to(".about-section", { y: "20%", duration: 6 }, 0)
+        .to(".about-section", { opacity: 0, delay: 2, duration: 3 }, 0)
         .fromTo(
           ".character-model",
           { pointerEvents: "inherit" },

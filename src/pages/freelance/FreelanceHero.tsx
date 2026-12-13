@@ -1,4 +1,4 @@
-import { scrollToLenis } from "../../components/utils/lenisProvider";
+import { scrollToLenis } from "../../components/utils/lenisStore";
 
 const FreelanceHero = () => {
   return (

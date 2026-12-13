@@ -10,27 +10,29 @@ const About = () => {
       itemType="https://schema.org/Person"
     >
       <meta itemProp="name" content="Ritesh Patil" />
-      <meta itemProp="jobTitle" content="AI/ML Engineer & Generative AI Developer" />
-      <meta itemProp="worksFor" content="Abhiyanta India Solutions" />
+      <meta itemProp="jobTitle" content="SAP BTP Associate & AI/ML Engineer" />
+      <meta itemProp="worksFor" content="Cloudstine" />
       <meta itemProp="url" content="https://riteshpatil.com/" />
       <div className="about-me">
         <h2 className="title">About Me</h2>
         <p className="para" itemProp="description">
-          I'm an <strong>AI/ML Engineer & Generative AI Developer</strong> based in{" "}
+          I'm an <strong>SAP BTP Associate &amp; AI/ML Engineer</strong> based in{" "}
           <span itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
             <span itemProp="addressLocality">Pune</span>,{" "}
             <span itemProp="addressRegion">Maharashtra</span>,{" "}
             <span itemProp="addressCountry">India</span>
           </span>
-          , currently building enterprise AI at{" "}
-          <strong itemProp="worksFor">Abhiyanta India Solutions</strong>.
-          I specialize in RAG Systems, Agentic AI pipelines, LangChain, LangGraph,
-          Computer Vision, and Cloud-Native AI Deployment — turning AI research into
-          production systems that actually ship. From deploying Medical Chatbots on{" "}
-          <strong>AWS EC2 with Docker</strong> to integrating Agentic AI into enterprise
-          M365 workflows with <strong>SAP AI Core</strong> and{" "}
-          <strong>Microsoft Copilot Studio</strong>, I focus on real-world impact over
-          prototypes.
+          , currently working at{" "}
+          <strong itemProp="worksFor">Cloudstine</strong>.
+          I integrate <strong>SAP Joule</strong> with <strong>SAP Ariba SLP</strong> on{" "}
+          <strong>SAP BTP</strong> — configuring IAS/IPS, OIDC trust, SAP Build Work Zone,
+          BTP destinations, and Sourcing CDM APIs — building on prior enterprise{" "}
+          <strong>SAP CAP (Node.js)</strong> &amp; <strong>SAP HANA Cloud</strong> engineering
+          at Abhiyanta India Solutions. Alongside SAP enterprise AI, I build production{" "}
+          <strong>RAG Systems, Agentic AI pipelines, and Computer Vision</strong> deployments
+          on AWS &amp; Docker, backed by{" "}
+          <strong>SAP Certified – Joule Studio Developer</strong> and{" "}
+          <strong>OCI 2025 Generative AI Professional</strong> certifications.
         </p>
       </div>
     </section>

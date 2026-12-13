@@ -2,7 +2,7 @@ import gsap from "gsap";
 
 export function initialFX() {
   document.body.style.overflowY = "auto";
-  
+
   const mainEl = document.getElementsByTagName("main")[0];
   if (mainEl) {
     mainEl.classList.add("main-active");
@@ -16,7 +16,12 @@ export function initialFX() {
 
   // Staggered reveal for texts without SplitText
   gsap.fromTo(
-    [".landing-info h3", ".landing-intro h2", ".landing-intro h1"],
+    [
+      ".landing-info .landing-role-prefix",
+      ".landing-info .landing-role-accent",
+      ".landing-intro .landing-greeting",
+      ".landing-intro h1",
+    ],
     { opacity: 0, y: 30, filter: "blur(5px)" },
     {
       opacity: 1,
@@ -40,7 +45,7 @@ export function initialFX() {
       delay: 0.8,
     }
   );
-  
+
   gsap.fromTo(
     [".header", ".icons-section", ".nav-fade"],
     { opacity: 0 },
@@ -52,13 +57,12 @@ export function initialFX() {
     }
   );
 
-  // Re-enable text loops for specific landing texts with simpler setup
   LoopText(".landing-h2-info", ".landing-h2-info-1");
   LoopText(".landing-h2-1", ".landing-h2-2");
 }
 
 function LoopText(selectorA: string, selectorB: string) {
-  var tl = gsap.timeline({ repeat: -1, repeatDelay: 1 });
+  const tl = gsap.timeline({ repeat: -1, repeatDelay: 1 });
   const delay = 4;
   const delay2 = delay * 2 + 1;
 

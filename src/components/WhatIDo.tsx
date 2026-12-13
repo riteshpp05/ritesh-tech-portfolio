@@ -7,23 +7,29 @@ const WhatIDo = () => {
   const setRef = (el: HTMLDivElement | null, index: number) => {
     containerRef.current[index] = el;
   };
+
   useEffect(() => {
+    const containers = containerRef.current.filter(
+      (el): el is HTMLDivElement => el !== null
+    );
+    const handlers = new Map<HTMLDivElement, () => void>();
+
     if (ScrollTrigger.isTouch) {
-      containerRef.current.forEach((container) => {
-        if (container) {
-          container.classList.remove("what-noTouch");
-          container.addEventListener("click", () => handleClick(container));
-        }
+      containers.forEach((container) => {
+        container.classList.remove("what-noTouch");
+        const onClick = () => handleClick(container);
+        handlers.set(container, onClick);
+        container.addEventListener("click", onClick);
       });
     }
+
     return () => {
-      containerRef.current.forEach((container) => {
-        if (container) {
-          container.removeEventListener("click", () => handleClick(container));
-        }
+      handlers.forEach((onClick, container) => {
+        container.removeEventListener("click", onClick);
       });
     };
   }, []);
+
   return (
     <div className="whatIDO">
       <div className="what-box">
@@ -87,19 +93,20 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>GENERATIVE AI & RAG</h3>
-              <h4>Intelligent AI Systems & Applications</h4>
+              <h3>GENERATIVE AI &amp; RAG</h3>
+              <h4>Intelligent AI Systems &amp; Applications</h4>
               <p>
                 Building production-ready Generative AI applications, RAG
                 pipelines, and Agentic AI systems that transform business
                 workflows and automate complex processes.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">LLMs &amp; Agents</div>
                 <div className="what-tags">LangChain</div>
                 <div className="what-tags">LangGraph</div>
                 <div className="what-tags">RAG &amp; FAISS</div>
+                <div className="what-tags">SAP Joule &amp; BTP</div>
                 <div className="what-tags">Prompt Engineering</div>
                 <div className="what-tags">Ollama</div>
               </div>
@@ -125,14 +132,14 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>CV & ML DEPLOYMENT</h3>
-              <h4>Computer Vision & Cloud-Native AI</h4>
+              <h3>CV &amp; ML DEPLOYMENT</h3>
+              <h4>Computer Vision &amp; Cloud-Native AI</h4>
               <p>
                 Developing end-to-end Computer Vision solutions and deploying
                 ML models to production using AWS, Docker, and MLOps
                 practices—real systems, not prototypes.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Python</div>
                 <div className="what-tags">TensorFlow</div>

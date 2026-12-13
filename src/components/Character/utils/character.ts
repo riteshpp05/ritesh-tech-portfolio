@@ -24,11 +24,11 @@ const setCharacter = (
           character.scale.set(7, 7, 7);
           character.position.set(0, 1, 0);
 
-          character.traverse((child: any) => {
-            if (child.isMesh) {
+          character.traverse((child) => {
+            if ((child as THREE.Mesh).isMesh) {
               const mesh = child as THREE.Mesh;
-              child.castShadow = true;
-              child.receiveShadow = true;
+              mesh.castShadow = true;
+              mesh.receiveShadow = true;
               mesh.frustumCulled = true;
             }
           });

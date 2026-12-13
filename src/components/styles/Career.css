@@ -58,9 +58,18 @@
 
 .career-info-in {
   display: flex;
-  width: 40%;
+  width: 42%;
   justify-content: space-between;
-  gap: 50px;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.career-date {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--accentColor);
 }
 
 .career-info h3 {
@@ -172,8 +181,12 @@
   }
 
   .career-info-in {
-    width: 45%;
-    gap: 20px;
+    width: 46%;
+    gap: 16px;
+  }
+
+  .career-date {
+    font-size: 17px;
   }
 
   .career-info-box p {
@@ -266,7 +279,7 @@
 
   .career-info-in,
   .career-info-box p {
-    padding-left: 5%;
+    padding-left: 40px;
   }
 
   .career-section {

@@ -1,5 +1,5 @@
 import { useReveal } from "../../hooks/useReveal";
-import { scrollToLenis } from "../../components/utils/lenisProvider";
+import { scrollToLenis } from "../../components/utils/lenisStore";
 
 const FreelanceFinalCTA = () => {
   const refs = useReveal(1, 0.15);

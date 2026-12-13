@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import "./styles/Loading.css";
-import { useLoading } from "../context/LoadingProvider";
+import { useLoading } from "../context/loadingContext";
 import { initialFX } from "./utils/initialFX";
 
 const Loading = ({ percent }: { percent: number }) => {
@@ -11,12 +11,15 @@ const Loading = ({ percent }: { percent: number }) => {
 
   useEffect(() => {
     if (percent >= 100) {
+      let t2: ReturnType<typeof setTimeout> | undefined;
       const t1 = setTimeout(() => {
         setLoaded(true);
-        const t2 = setTimeout(() => setIsLoaded(true), 500);
-        return () => clearTimeout(t2);
+        t2 = setTimeout(() => setIsLoaded(true), 500);
       }, 300);
-      return () => clearTimeout(t1);
+      return () => {
+        clearTimeout(t1);
+        if (t2) clearTimeout(t2);
+      };
     }
   }, [percent]);
 
@@ -46,7 +49,7 @@ const Loading = ({ percent }: { percent: number }) => {
     <>
       <div className="loading-header">
         <a href="/#" className="loader-title" data-cursor="disable">
-          <img src="/logo.png" alt="Ritesh Patil Logo" style={{ height: '40px', objectFit: 'contain' }} />
+          <img src="/logo.png" alt="Ritesh Patil Logo" style={{ height: "40px", objectFit: "contain" }} />
         </a>
         <div className={`loaderGame ${clicked ? "loader-out" : ""}`}>
           <div className="loaderGame-container">
@@ -91,38 +94,3 @@ const Loading = ({ percent }: { percent: number }) => {
 };
 
 export default Loading;
-
-export const setProgress = (setLoading: (value: number) => void) => {
-  let percent = 0;
-  
-  // Fast loading sequence without the complex math.random delays
-  const interval = setInterval(() => {
-    percent += 5;
-    if (percent >= 100) {
-      percent = 100;
-      clearInterval(interval);
-    }
-    setLoading(percent);
-  }, 30);
-
-  function clear() {
-    clearInterval(interval);
-    setLoading(100);
-  }
-
-  function loaded() {
-    return new Promise<number>((resolve) => {
-      clearInterval(interval);
-      let finishInterval = setInterval(() => {
-        if (percent < 100) {
-          percent += 2;
-          setLoading(percent);
-        } else {
-          resolve(100);
-          clearInterval(finishInterval);
-        }
-      }, 5);
-    });
-  }
-  return { loaded, percent, clear };
-};

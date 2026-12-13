@@ -12,14 +12,14 @@ const ArchitectureSection = ({ flows }: Props) => {
           <div className="case-study-arch-flow-title">{flow.title}</div>
           <div className="case-study-arch-nodes">
             {flow.nodes.map((node, j) => (
-              <span key={j} style={{ display: 'contents' }}>
+              <div key={j} className="case-study-arch-pair">
                 <div className="case-study-arch-node" title={node.description}>
                   {node.label}
                 </div>
                 {j < flow.nodes.length - 1 && (
-                  <span className="case-study-arch-arrow">→</span>
+                  <span className="case-study-arch-arrow" aria-hidden="true">→</span>
                 )}
-              </span>
+              </div>
             ))}
           </div>
         </div>

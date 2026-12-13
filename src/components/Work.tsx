@@ -1,9 +1,16 @@
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef, useEffect } from "react";
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
+  {
+    title: "SAP Joule Integration with SAP Ariba SLP",
+    category: "Enterprise AI & Procurement · Genting Malaysia Berhad",
+    tools: "SAP BTP, SAP Joule, SAP Ariba SLP, IAS, IPS, OIDC, SAP Build Work Zone, Ariba APIs",
+    image: "/images/sap_joule_ariba.jpg",
+    slug: "sap-joule-ariba-slp",
+  },
   {
     title: "Master Data Repository & Governance Platform",
     category: "Enterprise Data Management · SAP BTP",
@@ -55,13 +62,21 @@ interface Props {
 const Work = ({ onOpenProject }: Props) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
+  const animTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (animTimerRef.current) clearTimeout(animTimerRef.current);
+    };
+  }, []);
 
   const goToSlide = useCallback(
     (index: number) => {
       if (isAnimating) return;
       setIsAnimating(true);
       setCurrentIndex(index);
-      setTimeout(() => setIsAnimating(false), 500);
+      if (animTimerRef.current) clearTimeout(animTimerRef.current);
+      animTimerRef.current = setTimeout(() => setIsAnimating(false), 500);
     },
     [isAnimating]
   );

@@ -7,22 +7,30 @@
   background-color: var(--backgroundColor);
 }
 
-.contact-section h3 {
+.contact-section h2 {
   font-size: 60px;
   font-weight: 400;
   text-transform: uppercase;
-  margin: 0;
+  margin: 0 0 36px;
 }
 
 .contact-flex {
   display: flex;
   justify-content: space-between;
+  gap: 32px;
 }
 
-.contact-flex h4 {
+.contact-flex h3 {
+  font-size: 16px;
   font-weight: 500;
-  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 20px 0 8px;
   opacity: 0.6;
+}
+
+.contact-flex h3:first-child {
+  margin-top: 0;
 }
 
 .contact-box {
@@ -31,8 +39,8 @@
 }
 
 .contact-flex p {
-  margin-top: 10px;
-  margin-bottom: 20px;
+  margin-top: 6px;
+  margin-bottom: 16px;
 }
 
 a.contact-social {
@@ -46,31 +54,35 @@ a.contact-social:hover {
   color: var(--accentColor);
 }
 
-.contact-box h2 {
+.contact-credit {
   font-weight: 400;
-  font-size: 23px;
-  margin: 0;
+  font-size: 22px;
+  line-height: 1.45;
+  margin: 0 0 12px;
 }
 
-.contact-box h2>span {
+.contact-credit span {
   color: var(--accentColor);
+  font-weight: 500;
 }
 
-.contact-box h5 {
-  font-size: 20px;
+.contact-copyright {
+  font-size: 18px;
   font-weight: 500;
   line-height: 20px;
   display: flex;
-  gap: 10px;
-  opacity: 0.5;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.6;
+  margin: 0;
 }
 
 @media only screen and (max-width: 1600px) {
-  .contact-section h3 {
+  .contact-section h2 {
     font-size: 50px;
   }
 
-  .contact-box h2 {
+  .contact-credit {
     font-size: 20px;
   }
 
@@ -80,11 +92,11 @@ a.contact-social:hover {
 }
 
 @media only screen and (max-width: 1300px) {
-  .contact-section h3 {
+  .contact-section h2 {
     font-size: 40px;
   }
 
-  .contact-box h2 {
+  .contact-credit {
     font-size: 18px;
   }
 
@@ -100,20 +112,20 @@ a.contact-social:hover {
 @media only screen and (max-width: 900px) {
   .contact-flex {
     flex-direction: column;
-    gap: 40px;
+    gap: 36px;
   }
 
   .contact-flex p {
-    margin-bottom: 0px;
+    margin-bottom: 8px;
   }
 
-  .contact-flex h4 {
-    margin-top: 20px;
+  .contact-flex h3 {
+    margin-top: 16px;
   }
 
   .contact-section {
     margin-top: 50px;
-    padding-bottom: 50px;
+    padding-bottom: 84px;
   }
 
   .contact-container {
@@ -122,27 +134,33 @@ a.contact-social:hover {
 }
 
 @media only screen and (max-width: 480px) {
-  .contact-section h3 {
+  .contact-section h2 {
     font-size: 28px;
+    margin-bottom: 24px;
   }
+
   .contact-flex {
-    gap: 25px;
+    gap: 24px;
   }
+
   .contact-container {
     width: 100%;
     padding: 0 20px;
     box-sizing: border-box;
   }
+
   a.contact-social {
     display: inline-flex;
     align-items: center;
     padding: 8px 0;
     min-height: 44px;
   }
+
   .contact-flex p {
     word-break: break-word;
   }
-  .contact-box h2 {
+
+  .contact-credit {
     font-size: 16px;
   }
 }

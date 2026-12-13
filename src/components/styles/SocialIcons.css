@@ -104,17 +104,18 @@ div.resume-button span {
   .resume-button {
     transform: none;
     position: fixed;
-    bottom: 20px;
-    right: 15px;
-    font-size: 12px;
+    bottom: 14px;
+    right: 14px;
+    font-size: 11px;
     letter-spacing: 2px;
     line-height: normal;
-    background: rgba(5, 8, 16, 0.85);
+    background: rgba(5, 8, 16, 0.9);
     backdrop-filter: blur(10px);
-    padding: 8px 12px;
+    padding: 7px 11px;
     border-radius: 6px;
-    border: 1px solid rgba(255,255,255,0.1);
-    color: #ccc;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #eae5ec;
     z-index: 999;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
   }
 }

@@ -8,14 +8,14 @@ const FlowDiagram = ({ steps }: Props) => {
   return (
     <div className="case-study-flow">
       {steps.map((step, i) => (
-        <span key={i} style={{ display: 'contents' }}>
+        <div key={i} className="case-study-flow-pair">
           <div className="case-study-flow-step" title={step.description}>
             {step.label}
           </div>
           {i < steps.length - 1 && (
-            <span className="case-study-flow-arrow">→</span>
+            <span className="case-study-flow-arrow" aria-hidden="true">→</span>
           )}
-        </span>
+        </div>
       ))}
     </div>
   );

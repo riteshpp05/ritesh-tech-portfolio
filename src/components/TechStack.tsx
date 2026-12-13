@@ -11,7 +11,7 @@ import {
 } from "@react-three/rapier";
 
 // ---------------------------------------------------------------------------
-// Technology definitions – 22 AI/ML, GenAI, Cloud & Data technologies
+// Technology definitions – 23 AI/ML, GenAI, Cloud & Data technologies
 // ---------------------------------------------------------------------------
 interface TechDef {
   name: string;
@@ -206,6 +206,10 @@ function SphereGeo({
   isMobile,
 }: SphereProps) {
   const api = useRef<RapierRigidBody | null>(null);
+  const initialPos = useMemo<[number, number, number]>(
+    () => [r(10), r(8), r(8)],
+    [r]
+  );
   const initialYRot = useMemo(() => Math.random() * Math.PI * 2, []);
   // Random small spin direction
   const spinSpeed = useMemo(() => (Math.random() > 0.5 ? 0.025 : -0.025), []);
@@ -240,7 +244,7 @@ function SphereGeo({
       linearDamping={0.85}
       angularDamping={0.35}
       friction={0.2}
-      position={[r(10), r(8), r(8)]}
+      position={initialPos}
       rotation={[0, initialYRot, 0]}
       ref={api}
       colliders={false}
@@ -367,6 +371,16 @@ const TechStack = () => {
       });
     });
   }, []);
+
+  useEffect(() => {
+    return () => {
+      materials.forEach((mat) => {
+        mat.map?.dispose();
+        mat.emissiveMap?.dispose();
+        mat.dispose();
+      });
+    };
+  }, [materials]);
 
   return (
     <div className="techstack" ref={containerRef}>

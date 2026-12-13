@@ -153,10 +153,13 @@ body {
   text-align: center;
   position: absolute;
   width: 100%;
-  top: 120px;
+  top: 56px;
   left: 0;
   font-weight: 400;
   text-transform: uppercase;
+  z-index: 5;
+  pointer-events: none;
+  text-shadow: 0 4px 24px rgba(3, 7, 18, 0.75);
 }
 
 @media screen and (min-width: 768px) {

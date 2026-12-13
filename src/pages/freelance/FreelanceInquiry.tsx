@@ -269,7 +269,7 @@ const FreelanceInquiry = () => {
                     type="text"
                     autoComplete="organization"
                     className="fl-form-input"
-                    placeholder="Your company or organization (optional)"
+                    placeholder="Company / organization (optional)"
                     value={form.company}
                     onChange={handleChange}
                     onBlur={handleBlur}

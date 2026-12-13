@@ -54,7 +54,7 @@ const ProjectCaseStudy = () => {
       document.title = `${project.title} | Ritesh Patil`;
       
       // Update meta description
-      let metaDesc = document.querySelector('meta[name="description"]');
+      const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) {
         metaDesc.setAttribute('content', `${project.subtitle} — Case study by Ritesh Patil.`);
       }
@@ -125,13 +125,13 @@ const ProjectCaseStudy = () => {
   if (!project) {
     return (
       <div className="case-study-page">
-        <div className="case-study-content" style={{ padding: '120px 20px', textAlign: 'center' }}>
+        <main className="case-study-content" style={{ padding: '120px 20px', textAlign: 'center', alignItems: 'center' }}>
           <h1 style={{ fontSize: '32px', marginBottom: '16px' }}>Project Not Found</h1>
           <p style={{ color: '#6b7280', marginBottom: '24px' }}>
             The project you're looking for doesn't exist.
           </p>
-          <Link to="/" className="case-study-action-btn">← Back to Portfolio</Link>
-        </div>
+          <Link to="/" className="case-study-action-btn" style={{ alignSelf: 'center' }}>← Back to Portfolio</Link>
+        </main>
       </div>
     );
   }
@@ -178,7 +178,7 @@ const ProjectCaseStudy = () => {
           />
 
           {/* Main Content */}
-          <div className="case-study-content">
+          <main className="case-study-content">
             {/* Overview */}
             <section
               className="case-study-section case-study-fade-in"
@@ -351,7 +351,7 @@ const ProjectCaseStudy = () => {
               prevProject={prevProject}
               nextProject={nextProject}
             />
-          </div>
+          </main>
         </div>
       </div>
     </div>

@@ -52,8 +52,8 @@ const SERVICES: Service[] = [
     title: "System Integration",
     badge: "ENTERPRISE CONNECT",
     description:
-      "Bridge proprietary databases, SAP BTP services, payment gateways, and third-party SaaS APIs into cohesive, resilient software ecosystems.",
-    examples: ["SAP BTP & S/4HANA", "Zoho Books APIs", "Payment Gateways", "OData & REST", "VPC & Edge Relays"],
+      "Bridge proprietary databases, SAP BTP & Joule/Ariba services, payment gateways, and third-party SaaS APIs into cohesive, resilient software ecosystems.",
+    examples: ["SAP BTP & S/4HANA", "SAP Joule & Ariba", "Zoho Books APIs", "OData & REST", "IAS / OIDC Trust"],
   },
 ];
 
