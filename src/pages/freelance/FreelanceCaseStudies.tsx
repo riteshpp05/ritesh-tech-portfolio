@@ -1,9 +1,8 @@
 import { useReveal } from "../../hooks/useReveal";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { projects } from "../../data/projectData";
 
 const FreelanceCaseStudies = () => {
-  const navigate = useNavigate();
   const refs = useReveal(12, 0.08);
 
   return (
@@ -101,14 +100,14 @@ const FreelanceCaseStudies = () => {
                     </div>
                   )}
 
-                  <button
+                  <Link
                     className="fl-btn-primary fl-case-view-btn"
-                    onClick={() => navigate(`/projects/${project.slug}`)}
+                    to={`/projects/${project.slug}`}
                     aria-label={`Read plain-English case study and ER diagram for ${project.title}`}
                   >
                     <span>READ ER &amp; BREAKDOWN</span>
                     <span className="fl-btn-arrow" aria-hidden="true">→</span>
-                  </button>
+                  </Link>
                 </div>
               </div>
             </article>

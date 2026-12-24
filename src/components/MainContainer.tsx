@@ -1,5 +1,4 @@
-import { lazy, PropsWithChildren, Suspense, useEffect, useCallback, useState, useRef } from "react";
-import { useNavigate } from "react-router-dom";
+import { lazy, PropsWithChildren, Suspense, useEffect, useState, useRef } from "react";
 import About from "./About";
 import Career from "./Career";
 import Contact from "./Contact";
@@ -54,12 +53,6 @@ const LazyTechStack = () => {
 };
 
 const MainContainer = ({ children }: PropsWithChildren) => {
-  const navigate = useNavigate();
-
-  const openProject = useCallback((slug: string) => {
-    navigate(`/projects/${slug}`);
-  }, [navigate]);
-
   useEffect(() => {
     const resizeHandler = () => {
       setSplitText();
@@ -87,7 +80,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
           <About />
           <WhatIDo />
           <Career />
-          <Work onOpenProject={openProject} />
+          <Work />
           <LazyTechStack />
           <Contact />
         </div>

@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import "../components/styles/Freelance.css";
 import FreelanceNavbar from "./freelance/FreelanceNavbar";
 import FreelanceHero from "./freelance/FreelanceHero";
@@ -13,47 +12,6 @@ import FreelanceFinalCTA from "./freelance/FreelanceFinalCTA";
 import FreelanceFooter from "./freelance/FreelanceFooter";
 
 const FreelancePage = () => {
-  /* ── SEO: dynamic page title + meta ────────────────────── */
-  useEffect(() => {
-    const prevTitle = document.title;
-
-    document.title = "Freelance AI & Software Development | Ritesh Patil";
-
-    const metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
-    const prevDesc = metaDesc?.content ?? "";
-    if (metaDesc) {
-      metaDesc.content =
-        "Ritesh Patil provides AI development, GenAI, automation, web application, data and software engineering solutions for businesses. Start a project today.";
-    }
-
-    const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
-    const prevOgTitle = ogTitle?.content ?? "";
-    if (ogTitle) ogTitle.content = "Freelance AI & Software Development | Ritesh Patil";
-
-    const ogDesc = document.querySelector<HTMLMetaElement>('meta[property="og:description"]');
-    const prevOgDesc = ogDesc?.content ?? "";
-    if (ogDesc)
-      ogDesc.content =
-        "Ritesh Patil — AI/ML Engineer available for freelance AI, automation, web application and software engineering projects.";
-
-    const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
-    const prevOgUrl = ogUrl?.content ?? "";
-    if (ogUrl) ogUrl.content = "https://riteshpatil.com/freelance";
-
-    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    const prevCanonical = canonical?.href ?? "";
-    if (canonical) canonical.href = "https://riteshpatil.com/freelance";
-
-    return () => {
-      document.title = prevTitle;
-      if (metaDesc) metaDesc.content = prevDesc;
-      if (ogTitle) ogTitle.content = prevOgTitle;
-      if (ogDesc) ogDesc.content = prevOgDesc;
-      if (ogUrl) ogUrl.content = prevOgUrl;
-      if (canonical) canonical.href = prevCanonical;
-    };
-  }, []);
-
   return (
     <div className="fl-page" id="fl-top">
       {/* Skip link */}

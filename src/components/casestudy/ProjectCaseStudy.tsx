@@ -48,42 +48,9 @@ const ProjectCaseStudy = () => {
   const prevProject = currentIndex > 0 ? projects[currentIndex - 1] : undefined;
   const nextProject = currentIndex < projects.length - 1 ? projects[currentIndex + 1] : undefined;
 
-  // Set page title & meta
   useEffect(() => {
-    if (project) {
-      document.title = `${project.title} | Ritesh Patil`;
-      
-      // Update meta description
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) {
-        metaDesc.setAttribute('content', `${project.subtitle} — Case study by Ritesh Patil.`);
-      }
-
-      // Update OG tags
-      const setMeta = (property: string, content: string) => {
-        let el = document.querySelector(`meta[property="${property}"]`);
-        if (!el) {
-          el = document.createElement('meta');
-          el.setAttribute('property', property);
-          document.head.appendChild(el);
-        }
-        el.setAttribute('content', content);
-      };
-      setMeta('og:title', `${project.title} | Ritesh Patil`);
-      setMeta('og:description', project.subtitle);
-      setMeta('og:url', `https://riteshpatil.com/projects/${project.slug}`);
-      if (project.heroImage) {
-        setMeta('og:image', `https://riteshpatil.com${project.heroImage}`);
-      }
-    }
-
-    // Scroll to top on mount
     window.scrollTo(0, 0);
-
-    return () => {
-      document.title = 'Ritesh Patil — AI/ML Engineer & Generative AI Developer | Pune, India';
-    };
-  }, [project, slug]);
+  }, [slug]);
 
   // IntersectionObserver for active section tracking
   useEffect(() => {

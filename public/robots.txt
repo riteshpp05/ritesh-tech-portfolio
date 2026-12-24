@@ -1,5 +1,5 @@
-# Ritesh Patil — AI/ML Engineer & Generative AI Developer Portfolio
-# https://riteshpatil.com/
+# Ritesh Patil - SAP BTP and AI/ML portfolio
+# https://ritesh-tech-portfolio.vercel.app/
 
 # Allow all standard search engine crawlers
 User-agent: *
@@ -43,8 +43,4 @@ User-agent: CCBot
 Allow: /
 
 # Sitemap
-Sitemap: https://riteshpatil.com/sitemap.xml
-
-# LLMs.txt for AI Search Engines
-# https://llmstxt.org/
-LLMSTXT: https://riteshpatil.com/llms.txt
+Sitemap: https://ritesh-tech-portfolio.vercel.app/sitemap.xml

@@ -115,6 +115,7 @@
 }
 
 .carousel-case-study-link {
+  line-height: normal;
   display: inline-flex;
   align-items: center;
   margin-top: 20px;

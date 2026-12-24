@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { MdArrowOutward } from "react-icons/md";
 
@@ -6,7 +7,7 @@ interface Props {
   alt?: string;
   video?: string;
   link?: string;       // external link (kept for backwards compat)
-  onOpen?: () => void; // opens the in-page project viewer
+  to?: string;
 }
 
 const WorkImage = (props: Props) => {
@@ -32,11 +33,10 @@ const WorkImage = (props: Props) => {
   };
 
   const hasExternalLink = props.link && props.link.length > 0;
-  const hasOnOpen = !!props.onOpen;
 
   const content = (
     <>
-      {(hasExternalLink || hasOnOpen) && (
+      {(hasExternalLink || props.to) && (
         <div className="work-link">
           <MdArrowOutward />
         </div>
@@ -47,12 +47,12 @@ const WorkImage = (props: Props) => {
   );
 
   // In-page project viewer (preferred path)
-  if (hasOnOpen) {
+  if (props.to) {
     return (
       <div className="work-image">
-        <button
+        <Link
           className="work-image-in"
-          onClick={props.onOpen}
+          to={props.to}
           onMouseEnter={handleMouseEnter}
           onMouseLeave={() => setIsVideo(false)}
           data-cursor="disable"
@@ -60,7 +60,7 @@ const WorkImage = (props: Props) => {
           style={{ border: 'none', background: 'transparent', padding: 0, cursor: 'pointer', display: 'block', width: '100%' }}
         >
           {content}
-        </button>
+        </Link>
       </div>
     );
   }

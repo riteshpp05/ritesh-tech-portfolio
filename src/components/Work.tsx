@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState, useCallback, useRef, useEffect } from "react";
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
@@ -62,11 +63,7 @@ const projects = [
   },
 ];
 
-interface Props {
-  onOpenProject: (slug: string) => void;
-}
-
-const Work = ({ onOpenProject }: Props) => {
+const Work = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
   const animTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -132,21 +129,21 @@ const Work = ({ onOpenProject }: Props) => {
                           <span className="tools-label">Tools &amp; Features</span>
                           <p>{project.tools}</p>
                         </div>
-                        <button
+                        <Link
                           className="carousel-case-study-link"
-                          onClick={() => onOpenProject(project.slug)}
+                          to={`/projects/${project.slug}`}
                           data-cursor="disable"
                           aria-label={`Read case study: ${project.title}`}
                         >
                           Read Case Study →
-                        </button>
+                        </Link>
                       </div>
                     </div>
                     <div className="carousel-image-wrapper">
                       <WorkImage
                         image={project.image}
                         alt={project.title}
-                        onOpen={() => onOpenProject(project.slug)}
+                        to={`/projects/${project.slug}`}
                       />
                     </div>
                   </div>

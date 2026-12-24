@@ -107,6 +107,10 @@
 }
 
 /* ── Neo-Brutalist Buttons ─────────────────────────────────── */
+a.fl-case-view-btn {
+  line-height: normal;
+}
+
 .fl-btn-primary {
   display: inline-flex;
   align-items: center;

@@ -1,0 +1,106 @@
+{
+  "@type": "Person",
+  "name": "Ritesh Patil",
+  "alternateName": [
+    "Ritesh P Patil",
+    "riteshpp05"
+  ],
+  "jobTitle": "SAP BTP Associate & AI/ML Engineer",
+  "description": "SAP BTP Associate at Cloudstine & AI/ML Engineer from Pune, India. Integrating SAP Joule with SAP Ariba SLP on SAP BTP alongside production SAP CAP platforms, RAG Systems, Agentic AI applications, Computer Vision solutions, and AWS/Docker deployments.",
+  "email": "mailto:riteshpatil702811@gmail.com",
+  "telephone": "+917028111146",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "addressCountry": "IN"
+  },
+  "alumniOf": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "MIT World Peace University",
+      "url": "https://mitwpu.edu.in/"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "Abasaheb Garware College",
+      "url": "https://www.agc.edu.in/"
+    }
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Cloudstine",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pune",
+      "addressCountry": "IN"
+    }
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/ritesh-patil-32946b26b/",
+    "https://github.com/riteshpp05"
+  ],
+  "knowsAbout": [
+    "SAP BTP",
+    "SAP Joule",
+    "SAP Ariba SLP",
+    "SAP Build Work Zone",
+    "SAP CAP",
+    "SAP HANA Cloud",
+    "SAP Build Process Automation",
+    "SAP AI Core",
+    "IAS/IPS",
+    "OIDC Trust",
+    "XSUAA",
+    "OData V4",
+    "Generative AI",
+    "Large Language Models",
+    "RAG Systems",
+    "Agentic AI",
+    "LangChain",
+    "LangGraph",
+    "Ollama",
+    "OpenAI GPT-4",
+    "Computer Vision",
+    "YOLO",
+    "TensorFlow",
+    "OpenCV",
+    "Python",
+    "FastAPI",
+    "AWS EC2",
+    "AWS SageMaker",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "MLOps",
+    "FAISS",
+    "Pinecone",
+    "Prompt Engineering"
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "SAP Certified – Joule Studio Developer",
+      "dateCreated": "2026"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional",
+      "dateCreated": "2025"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "postgraduate diploma",
+      "name": "PG Diploma in Artificial Intelligence & Machine Learning",
+      "educationalLevel": "Postgraduate",
+      "recognizedBy": {
+        "@type": "EducationalOrganization",
+        "name": "MIT World Peace University",
+        "url": "https://mitwpu.edu.in/"
+      },
+      "dateCreated": "2025"
+    }
+  ]
+}

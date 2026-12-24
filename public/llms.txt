@@ -64,8 +64,19 @@ Offline-first educational platform serving rural and low-connectivity areas. Bui
 
 ## Contact & Links
 
-- **Website**: https://riteshpatil.com/
+- **Website**: https://ritesh-tech-portfolio.vercel.app/
 - **LinkedIn**: https://www.linkedin.com/in/ritesh-patil-32946b26b/
 - **GitHub**: https://github.com/riteshpp05
 - **Email**: riteshpatil702811@gmail.com
-- **Resume/CV**: https://riteshpatil.com/Ritesh_Patil.pdf
+- **Resume/CV**: https://ritesh-tech-portfolio.vercel.app/Ritesh_Patil.pdf
+
+## Case studies
+
+- [SAP Joule Integration with SAP Ariba SLP](https://ritesh-tech-portfolio.vercel.app/projects/sap-joule-ariba-slp)
+- [SAP BTP Observability Lens (BTP Lens)](https://ritesh-tech-portfolio.vercel.app/projects/btp-lens)
+- [Master Data Repository & Governance Platform](https://ritesh-tech-portfolio.vercel.app/projects/mdr)
+- [CEO-Tower](https://ritesh-tech-portfolio.vercel.app/projects/ceo-tower)
+- [Industrial Object Detection & Inspection](https://ritesh-tech-portfolio.vercel.app/projects/industrial-object-detection)
+- [Multimodal RAG Chatbot](https://ritesh-tech-portfolio.vercel.app/projects/multimodal-rag)
+- [Medical Knowledge RAG Chatbot](https://ritesh-tech-portfolio.vercel.app/projects/medical-chatbot)
+- [Virtual Kiosk — Offline Learning Platform](https://ritesh-tech-portfolio.vercel.app/projects/virtual-kiosk)

@@ -1,3 +1,4 @@
+import { origin } from "../seo";
 import "./styles/About.css";
 
 const About = () => {
@@ -12,7 +13,7 @@ const About = () => {
       <meta itemProp="name" content="Ritesh Patil" />
       <meta itemProp="jobTitle" content="SAP BTP Associate & AI/ML Engineer" />
       <meta itemProp="worksFor" content="Cloudstine" />
-      <meta itemProp="url" content="https://riteshpatil.com/" />
+      <meta itemProp="url" content={origin + "/"} />
       <div className="about-me">
         <h2 className="title">About Me</h2>
         <p className="para" itemProp="description">
